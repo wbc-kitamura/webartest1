@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
   <title>はじめてのWebAR</title>
   <!-- A-Frame と AR.js（マーカーベース）の読み込み -->
   <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
@@ -12,7 +12,7 @@
   <a-scene embedded arjs>
     <!-- デフォルトの「HIRO」マーカーを認識したときに表示する3Dオブジェクト -->
     <a-marker preset="hiro">
-      <a-box position="0 0.5 0" material="color: #4CC3D9; opacity: 0.9;"></a-box>
+      <a-box position="0 0 0" material="color: #4CC3D9; opacity: 0.9;"></a-box>
     </a-marker>
 
     <!-- カメラ -->
